@@ -20,6 +20,7 @@ htmlcov/
 # Generated experiments; recorded sample fixtures remain tracked
 results-ci/
 results/demo/
+results/arbiter_demo/
 results/city_demo/
 results/cache/
 results/city_run/
